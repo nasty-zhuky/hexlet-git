@@ -1,4 +1,4 @@
 git is awesome.
 new line
 experiment with amend
-index
+we're going to the sea!
